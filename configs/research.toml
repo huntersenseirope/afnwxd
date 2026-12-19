@@ -1,0 +1,6 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+case_study = "Avengers: Doomsday"
+market = "IN"
+currency = "INR"
+gross_basis = "Theatrical box office gross"
+horizons_days = [1, 7, 14, 30, 60]
